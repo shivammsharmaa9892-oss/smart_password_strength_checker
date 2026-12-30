@@ -1,2 +1,21 @@
-body.{
-  bg-color
+body {
+  color: white;
+  font-family: Arial, sans-serif;
+  background-color:darkgreen;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  justify-content:center;
+  align-items:center;
+  box-shadow:none;
+  display: flex;
+  min-height: 100vh
+}
+.container {
+  background-color: #1e293b;
+  width: 100%;
+  max-width: 430px;
+  border-radius: 16px;
+  box-shadow: none;
+  padding: 30px;
+}
